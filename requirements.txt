@@ -1,0 +1,8 @@
+pylint
+pandas
+matplotlib
+IPython
+datetime
+networkx
+pdoc
+pytest
